@@ -19,14 +19,14 @@ importers:
         version: 3.5.46(typescript@6.0.3)
       vue-router:
         specifier: 5.5.3
-        version: 5.5.3(@vue/compiler-sfc@3.5.46)(rolldown@1.3.4)(rollup@4.62.5)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0))(vue@3.5.46(typescript@6.0.3))
+        version: 5.5.3(@vue/compiler-sfc@3.5.46)(rolldown@1.3.4)(rollup@4.62.5)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0))(vue@3.5.46(typescript@6.0.3))
     devDependencies:
       '@baldeweg/ui':
         specifier: 0.20.4
-        version: 0.20.4(@tailwindcss/vite@4.3.5(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0)))(tailwindcss@4.3.5)(vue-router@5.5.3(@vue/compiler-sfc@3.5.46)(rolldown@1.3.4)(rollup@4.62.5)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0))(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))
+        version: 0.20.4(@tailwindcss/vite@4.3.5(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)))(tailwindcss@4.3.5)(vue-router@5.5.3(@vue/compiler-sfc@3.5.46)(rolldown@1.3.4)(rollup@4.62.5)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0))(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))
       '@tailwindcss/vite':
         specifier: 4.3.5
-        version: 4.3.5(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0))
+        version: 4.3.5(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0))
       '@tsconfig/node26':
         specifier: 26.0.2
         version: 26.0.2
@@ -47,16 +47,16 @@ importers:
         version: 2.1.18(vue@3.5.46(typescript@6.0.3))
       '@vitejs/plugin-vue':
         specifier: 6.0.11
-        version: 6.0.11(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0))(vue@3.5.46(typescript@6.0.3))
+        version: 6.0.11(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0))(vue@3.5.46(typescript@6.0.3))
       '@vitest/eslint-plugin':
         specifier: 1.6.28
-        version: 1.6.28(@typescript-eslint/eslint-plugin@8.67.0(@typescript-eslint/parser@8.67.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.11)(jsdom@31.0.1)(msw@3.0.8(@types/node@26.6.11)(graphql@16.14.2)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0)))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0)))
+        version: 1.6.28(@typescript-eslint/eslint-plugin@8.67.0(@typescript-eslint/parser@8.67.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.11)(jsdom@31.0.1)(msw@3.0.8(@types/node@26.6.11)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)))
       '@vue/eslint-config-prettier':
         specifier: 10.2.0
         version: 10.2.0(eslint@10.16.0(jiti@2.7.0))(prettier@3.10.1)
       '@vue/eslint-config-typescript':
         specifier: 14.9.0
-        version: 14.9.0(eslint-plugin-vue@10.12.1(@typescript-eslint/parser@8.67.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(vue-eslint-parser@10.4.1(eslint@10.16.0(jiti@2.7.0))))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)
+        version: 14.9.0(eslint-plugin-vue@10.13.0(@typescript-eslint/parser@8.67.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(vue-eslint-parser@10.4.2(eslint@10.16.0(jiti@2.7.0))))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)
       '@vue/test-utils':
         specifier: 2.6.0
         version: 2.6.0(@vue/compiler-dom@3.5.46)(@vue/server-renderer@3.5.46)(vue@3.5.46(typescript@6.0.3))
@@ -76,8 +76,8 @@ importers:
         specifier: 10.16.0
         version: 10.16.0(jiti@2.7.0)
       eslint-plugin-vue:
-        specifier: 10.12.1
-        version: 10.12.1(@typescript-eslint/parser@8.67.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(vue-eslint-parser@10.4.1(eslint@10.16.0(jiti@2.7.0)))
+        specifier: 10.13.0
+        version: 10.13.0(@typescript-eslint/parser@8.67.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(vue-eslint-parser@10.4.2(eslint@10.16.0(jiti@2.7.0)))
       jiti:
         specifier: 2.7.0
         version: 2.7.0
@@ -89,7 +89,7 @@ importers:
         version: 31.0.1
       msw:
         specifier: 3.0.8
-        version: 3.0.8(@types/node@26.6.11)(graphql@16.14.2)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0))
+        version: 3.0.8(@types/node@26.6.11)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0))
       prettier:
         specifier: 3.10.1
         version: 3.10.1
@@ -101,16 +101,16 @@ importers:
         version: 6.0.3
       vite:
         specifier: 8.4.0
-        version: 8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0)
+        version: 8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)
       vite-plugin-pwa:
         specifier: 2.0.0
-        version: 2.0.0(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0))(workbox-build@7.4.1)(workbox-window@7.4.1)
+        version: 2.0.0(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0))(workbox-build@7.4.1)(workbox-window@7.4.1)
       vite-plugin-webfont-dl:
         specifier: 3.14.1
-        version: 3.14.1(debug@4.4.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0))
+        version: 3.14.1(debug@4.4.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0))
       vitest:
         specifier: 5.1.2
-        version: 5.1.2(@types/node@26.6.11)(jsdom@31.0.1)(msw@3.0.8(@types/node@26.6.11)(graphql@16.14.2)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0)))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0))
+        version: 5.1.2(@types/node@26.6.11)(jsdom@31.0.1)(msw@3.0.8(@types/node@26.6.11)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0))
       vue-i18n:
         specifier: 11.4.24
         version: 11.4.24(vue@3.5.46(typescript@6.0.3))
@@ -1936,14 +1936,14 @@ packages:
       eslint-config-prettier:
         optional: true
 
-  eslint-plugin-vue@10.12.1:
-    resolution: {integrity: sha512-Z5hmchVWq4EEOCn131J2p/uS4hjkrC+goPV5c/YApTY68xTqV3K5IYqD0mYGupDvZ6iYoTSuhSZUoWN+gZIqZQ==}
+  eslint-plugin-vue@10.13.0:
+    resolution: {integrity: sha512-6WJaRHDEhGw+aklA2byYXtlA4Nq6JpZXRfw9OZp8lSGDcNtWcQztNSmJk11/4WyoTj9qL2/gqNZMQPL9t1lbsA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
-      '@stylistic/eslint-plugin': ^2.0.0 || ^3.0.0 || ^4.0.0 || ^5.0.0
+      '@stylistic/eslint-plugin': ^2.0.0 || ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0
       '@typescript-eslint/parser': ^7.0.0 || ^8.0.0
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
-      vue-eslint-parser: ^10.3.0
+      vue-eslint-parser: ^10.4.2
     peerDependenciesMeta:
       '@stylistic/eslint-plugin':
         optional: true
@@ -2168,10 +2168,6 @@ packages:
 
   graceful-fs@4.2.11:
     resolution: {integrity: sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==}
-
-  graphql@16.14.2:
-    resolution: {integrity: sha512-Chq1s4CY7jmh8gO2qvLIJyfCDIN+EHLFW/9iShnp1z8FjBQMoodWP1kDC36VAMXXIvAjj4ARa7ntfAV2BrjsbA==}
-    engines: {node: ^12.22.0 || ^14.16.0 || ^16.0.0 || >=17.0.0}
 
   has-bigints@1.1.0:
     resolution: {integrity: sha512-R3pbpkcIqv2Pm3dUwgjclDRVmWpTJW2DcMzcIhEXEx1oh/CEMObMm3KLmRJOdvhM7o4uQBnwr8pzRK2sJWIqfg==}
@@ -2761,6 +2757,7 @@ packages:
   postcss-selector-parser@7.2.0:
     resolution: {integrity: sha512-Khh/tERVBn0I1499dvBSHY0pWJloMJWUxDsOBM0CCDPAcVZ10Jl2L1qy1f19uEX22spa8Mv7DCdEQJc0cGwBhQ==}
     engines: {node: '>=4'}
+    deprecated: Double-escapes CSS Modules class names (#362). Use 7.2.1.
 
   postcss@8.5.32:
     resolution: {integrity: sha512-LJlKCCAUFKOuZxipUdYw1NzIITEsPcgyOG9LkvRJvuKj/bRzbuRY0ARXvL0pWGpsZvn8jku+LMep2eU0seHp8g==}
@@ -3353,6 +3350,12 @@ packages:
     peerDependencies:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
 
+  vue-eslint-parser@10.4.2:
+    resolution: {integrity: sha512-WMpzulb50kb6snghzoGzS++62wcOszAk/piYcnvzdStM8Wni/BmogYltpoOFv2eK9hDbXxvwFQgnwZGpAoUfpA==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+    peerDependencies:
+      eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
+
   vue-i18n@11.4.24:
     resolution: {integrity: sha512-tJOAoZawEz2xFdDyHD2prvIjf1VbsTJUUeAe0VY9wiMzZV/SYhq3uz92achoGPGZk9eaBykyAI2NcvUcsX/ESw==}
     engines: {node: '>= 22'}
@@ -3506,11 +3509,6 @@ packages:
 
   yallist@3.1.1:
     resolution: {integrity: sha512-a4UGQaWPH59mOXUYnAG2ewncQS4i4F43Tv3JoAM+s2VDAmS9NsK8GpDMLrCHPksFT7h3K6TOoUNn2pb7RoXx4g==}
-
-  yaml@2.9.0:
-    resolution: {integrity: sha512-2AvhNX3mb8zd6Zy7INTtSpl1F15HW6Wnqj0srWlkKLcpYl/gMIMJiyuGq2KeI2YFxUPjdlB+3Lc10seMLtL4cA==}
-    engines: {node: '>= 14.6'}
-    hasBin: true
 
   yargs-parser@22.0.0:
     resolution: {integrity: sha512-rwu/ClNdSMpkSrUb+d6BRsSkLUq1fmfsY6TOpYzTwvwkg1/NRG85KBy3kq++A8LKQwX6lsu+aWad+2khvuXrqw==}
@@ -4219,12 +4217,12 @@ snapshots:
       '@babel/helper-string-parser': 8.1.3
       '@babel/helper-validator-identifier': 8.0.6
 
-  '@baldeweg/ui@0.20.4(@tailwindcss/vite@4.3.5(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0)))(tailwindcss@4.3.5)(vue-router@5.5.3(@vue/compiler-sfc@3.5.46)(rolldown@1.3.4)(rollup@4.62.5)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0))(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))':
+  '@baldeweg/ui@0.20.4(@tailwindcss/vite@4.3.5(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)))(tailwindcss@4.3.5)(vue-router@5.5.3(@vue/compiler-sfc@3.5.46)(rolldown@1.3.4)(rollup@4.62.5)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0))(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))':
     dependencies:
-      '@tailwindcss/vite': 4.3.5(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0))
+      '@tailwindcss/vite': 4.3.5(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0))
       tailwindcss: 4.3.5
       vue: 3.5.46(typescript@6.0.3)
-      vue-router: 5.5.3(@vue/compiler-sfc@3.5.46)(rolldown@1.3.4)(rollup@4.62.5)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0))(vue@3.5.46(typescript@6.0.3))
+      vue-router: 5.5.3(@vue/compiler-sfc@3.5.46)(rolldown@1.3.4)(rollup@4.62.5)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0))(vue@3.5.46(typescript@6.0.3))
 
   '@cacheable/memory@2.2.0':
     dependencies:
@@ -4634,12 +4632,12 @@ snapshots:
       '@tailwindcss/oxide-win32-arm64-msvc': 4.3.5
       '@tailwindcss/oxide-win32-x64-msvc': 4.3.5
 
-  '@tailwindcss/vite@4.3.5(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0))':
+  '@tailwindcss/vite@4.3.5(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0))':
     dependencies:
       '@tailwindcss/node': 4.3.5
       '@tailwindcss/oxide': 4.3.5
       tailwindcss: 4.3.5
-      vite: 8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0)
+      vite: 8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)
 
   '@trickfilm400/rollup-plugin-off-main-thread@3.0.0-pre1':
     dependencies:
@@ -4842,13 +4840,13 @@ snapshots:
       unhead: 2.1.18
       vue: 3.5.46(typescript@6.0.3)
 
-  '@vitejs/plugin-vue@6.0.11(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0))(vue@3.5.46(typescript@6.0.3))':
+  '@vitejs/plugin-vue@6.0.11(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0))(vue@3.5.46(typescript@6.0.3))':
     dependencies:
       '@rolldown/pluginutils': 1.0.1
-      vite: 8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0)
+      vite: 8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)
       vue: 3.5.46(typescript@6.0.3)
 
-  '@vitest/eslint-plugin@1.6.28(@typescript-eslint/eslint-plugin@8.67.0(@typescript-eslint/parser@8.67.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.11)(jsdom@31.0.1)(msw@3.0.8(@types/node@26.6.11)(graphql@16.14.2)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0)))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0)))':
+  '@vitest/eslint-plugin@1.6.28(@typescript-eslint/eslint-plugin@8.67.0(@typescript-eslint/parser@8.67.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.11)(jsdom@31.0.1)(msw@3.0.8(@types/node@26.6.11)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)))':
     dependencies:
       '@typescript-eslint/scope-manager': 8.72.0
       '@typescript-eslint/utils': 8.72.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)
@@ -4856,19 +4854,19 @@ snapshots:
     optionalDependencies:
       '@typescript-eslint/eslint-plugin': 8.67.0(@typescript-eslint/parser@8.67.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)
       typescript: 6.0.3
-      vitest: 5.1.2(@types/node@26.6.11)(jsdom@31.0.1)(msw@3.0.8(@types/node@26.6.11)(graphql@16.14.2)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0)))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0))
+      vitest: 5.1.2(@types/node@26.6.11)(jsdom@31.0.1)(msw@3.0.8(@types/node@26.6.11)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0))
     transitivePeerDependencies:
       - supports-color
 
-  '@vitest/mocker@5.1.2(msw@3.0.8(@types/node@26.6.11)(graphql@16.14.2)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0)))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0))':
+  '@vitest/mocker@5.1.2(msw@3.0.8(@types/node@26.6.11)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      msw: 3.0.8(@types/node@26.6.11)(graphql@16.14.2)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0))
-      vite: 8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0)
+      msw: 3.0.8(@types/node@26.6.11)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0))
+      vite: 8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)
 
   '@vitest/spy@5.1.2': {}
 
@@ -4973,11 +4971,11 @@ snapshots:
     transitivePeerDependencies:
       - '@types/eslint'
 
-  '@vue/eslint-config-typescript@14.9.0(eslint-plugin-vue@10.12.1(@typescript-eslint/parser@8.67.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(vue-eslint-parser@10.4.1(eslint@10.16.0(jiti@2.7.0))))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)':
+  '@vue/eslint-config-typescript@14.9.0(eslint-plugin-vue@10.13.0(@typescript-eslint/parser@8.67.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(vue-eslint-parser@10.4.2(eslint@10.16.0(jiti@2.7.0))))(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)':
     dependencies:
       '@typescript-eslint/utils': 8.67.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)
       eslint: 10.16.0(jiti@2.7.0)
-      eslint-plugin-vue: 10.12.1(@typescript-eslint/parser@8.67.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(vue-eslint-parser@10.4.1(eslint@10.16.0(jiti@2.7.0)))
+      eslint-plugin-vue: 10.13.0(@typescript-eslint/parser@8.67.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(vue-eslint-parser@10.4.2(eslint@10.16.0(jiti@2.7.0)))
       fast-glob: 3.3.3
       typescript-eslint: 8.67.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)
       vue-eslint-parser: 10.4.1(eslint@10.16.0(jiti@2.7.0))
@@ -5474,7 +5472,7 @@ snapshots:
     optionalDependencies:
       eslint-config-prettier: 10.1.8(eslint@10.16.0(jiti@2.7.0))
 
-  eslint-plugin-vue@10.12.1(@typescript-eslint/parser@8.67.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(vue-eslint-parser@10.4.1(eslint@10.16.0(jiti@2.7.0))):
+  eslint-plugin-vue@10.13.0(@typescript-eslint/parser@8.67.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(vue-eslint-parser@10.4.2(eslint@10.16.0(jiti@2.7.0))):
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.16.0(jiti@2.7.0))
       eslint: 10.16.0(jiti@2.7.0)
@@ -5482,7 +5480,7 @@ snapshots:
       nth-check: 2.1.1
       postcss-selector-parser: 7.2.0
       semver: 7.8.5
-      vue-eslint-parser: 10.4.1(eslint@10.16.0(jiti@2.7.0))
+      vue-eslint-parser: 10.4.2(eslint@10.16.0(jiti@2.7.0))
       xml-name-validator: 5.0.0
     optionalDependencies:
       '@typescript-eslint/parser': 8.67.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)
@@ -5738,9 +5736,6 @@ snapshots:
   gopd@1.2.0: {}
 
   graceful-fs@4.2.11: {}
-
-  graphql@16.14.2:
-    optional: true
 
   has-bigints@1.1.0: {}
 
@@ -6145,7 +6140,7 @@ snapshots:
 
   ms@2.1.3: {}
 
-  msw@3.0.8(@types/node@26.6.11)(graphql@16.14.2)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0)):
+  msw@3.0.8(@types/node@26.6.11)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)):
     dependencies:
       '@inquirer/confirm': 6.2.0(@types/node@26.6.11)
       '@msw/url': 0.1.3
@@ -6160,9 +6155,8 @@ snapshots:
       until-async: 3.0.2
       yargs: 18.2.0
     optionalDependencies:
-      graphql: 16.14.2
       typescript: 6.0.3
-      vite: 8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0)
+      vite: 8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)
     transitivePeerDependencies:
       - '@types/node'
       - supports-color
@@ -6781,7 +6775,7 @@ snapshots:
       pathe: 2.0.3
       picomatch: 4.0.7
 
-  unplugin@3.7.0(rolldown@1.3.4)(rollup@4.62.5)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0)):
+  unplugin@3.7.0(rolldown@1.3.4)(rollup@4.62.5)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)):
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@rolldown/pluginutils': 1.0.1
@@ -6790,7 +6784,7 @@ snapshots:
     optionalDependencies:
       rolldown: 1.3.4
       rollup: 4.62.5
-      vite: 8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0)
+      vite: 8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)
 
   until-async@3.0.2: {}
 
@@ -6808,28 +6802,28 @@ snapshots:
 
   util-deprecate@1.0.2: {}
 
-  vite-plugin-pwa@2.0.0(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0))(workbox-build@7.4.1)(workbox-window@7.4.1):
+  vite-plugin-pwa@2.0.0(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0))(workbox-build@7.4.1)(workbox-window@7.4.1):
     dependencies:
       debug: 4.4.3
       pretty-bytes: 6.1.1
       tinyglobby: 0.2.17
-      vite: 8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0)
+      vite: 8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)
       workbox-build: 7.4.1
       workbox-window: 7.4.1
     transitivePeerDependencies:
       - supports-color
 
-  vite-plugin-webfont-dl@3.14.1(debug@4.4.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0)):
+  vite-plugin-webfont-dl@3.14.1(debug@4.4.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)):
     dependencies:
       axios: 1.21.1(debug@4.4.3)
       clean-css: 5.3.3
       picocolors: 1.1.1
-      vite: 8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0)
+      vite: 8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)
     transitivePeerDependencies:
       - debug
       - supports-color
 
-  vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0):
+  vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -6842,12 +6836,11 @@ snapshots:
       jiti: 2.7.0
       napi-windows-process-start-time: 0.1.0
       terser: 5.50.0
-      yaml: 2.9.0
 
-  vitest@5.1.2(@types/node@26.6.11)(jsdom@31.0.1)(msw@3.0.8(@types/node@26.6.11)(graphql@16.14.2)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0)))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0)):
+  vitest@5.1.2(@types/node@26.6.11)(jsdom@31.0.1)(msw@3.0.8(@types/node@26.6.11)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(msw@3.0.8(@types/node@26.6.11)(graphql@16.14.2)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0)))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0))
+      '@vitest/mocker': 5.1.2(msw@3.0.8(@types/node@26.6.11)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -6858,7 +6851,7 @@ snapshots:
       tinybench: 6.2.3
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0)
+      vite: 8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@types/node': 26.6.11
@@ -6893,6 +6886,18 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  vue-eslint-parser@10.4.2(eslint@10.16.0(jiti@2.7.0)):
+    dependencies:
+      debug: 4.4.3
+      eslint: 10.16.0(jiti@2.7.0)
+      eslint-scope: 9.1.2
+      eslint-visitor-keys: 5.0.1
+      espree: 11.2.0
+      esquery: 1.7.0
+      semver: 7.8.5
+    transitivePeerDependencies:
+      - supports-color
+
   vue-i18n@11.4.24(vue@3.5.46(typescript@6.0.3)):
     dependencies:
       '@intlify/core-base': 11.4.24
@@ -6901,7 +6906,7 @@ snapshots:
       '@vue/devtools-api': 6.6.4
       vue: 3.5.46(typescript@6.0.3)
 
-  vue-router@5.5.3(@vue/compiler-sfc@3.5.46)(rolldown@1.3.4)(rollup@4.62.5)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0))(vue@3.5.46(typescript@6.0.3)):
+  vue-router@5.5.3(@vue/compiler-sfc@3.5.46)(rolldown@1.3.4)(rollup@4.62.5)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0))(vue@3.5.46(typescript@6.0.3)):
     dependencies:
       '@vue-macros/common': 3.1.4(vue@3.5.46(typescript@6.0.3))
       '@vue/devtools-api': 8.2.1
@@ -6917,12 +6922,12 @@ snapshots:
       picomatch: 4.0.7
       scule: 1.3.0
       tinyglobby: 0.2.17
-      unplugin: 3.7.0(rolldown@1.3.4)(rollup@4.62.5)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0))
+      unplugin: 3.7.0(rolldown@1.3.4)(rollup@4.62.5)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0))
       unplugin-utils: 0.3.2
       vue: 3.5.46(typescript@6.0.3)
     optionalDependencies:
       '@vue/compiler-sfc': 3.5.46
-      vite: 8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0)
+      vite: 8.4.0(@types/node@26.6.11)(jiti@2.7.0)(terser@5.50.0)
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@rsbuild/core'
@@ -7143,9 +7148,6 @@ snapshots:
   y18n@5.0.8: {}
 
   yallist@3.1.1: {}
-
-  yaml@2.9.0:
-    optional: true
 
   yargs-parser@22.0.0: {}
 
