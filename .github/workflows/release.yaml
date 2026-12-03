@@ -19,7 +19,7 @@ jobs:
           git config --global user.email "a@baldeweg.org"
           git config --global user.name "André Baldeweg"
       - name: Use Node.js 22.x
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: 26.x
       - name: Set version in package.json
