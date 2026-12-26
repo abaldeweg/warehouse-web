@@ -22,8 +22,8 @@ importers:
         version: 5.7.7(@vue/compiler-sfc@3.5.48)(rolldown@1.6.0)(rollup@4.62.5)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4))(vue@3.5.48(typescript@6.0.3))
     devDependencies:
       '@baldeweg/ui':
-        specifier: 0.20.4
-        version: 0.20.4(@tailwindcss/vite@4.3.5(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4)))(tailwindcss@4.3.5)(vue-router@5.7.7(@vue/compiler-sfc@3.5.48)(rolldown@1.6.0)(rollup@4.62.5)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4))(vue@3.5.48(typescript@6.0.3)))(vue@3.5.48(typescript@6.0.3))
+        specifier: 0.21.1
+        version: 0.21.1(@tailwindcss/vite@4.3.5(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4)))(tailwindcss@4.3.5)(vue-router@5.7.7(@vue/compiler-sfc@3.5.48)(rolldown@1.6.0)(rollup@4.62.5)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4))(vue@3.5.48(typescript@6.0.3)))(vue@3.5.48(typescript@6.0.3))
       '@tailwindcss/vite':
         specifier: 4.3.5
         version: 4.3.5(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4))
@@ -627,13 +627,13 @@ packages:
     resolution: {integrity: sha512-WCsemW40Cpc6gouC1SrY6PBaZ+oLRlEVY9XBvZBI7il/HyUrb2nJ505wE1MHEFyDZNnrWDEuy4jL50WVHfTTSQ==}
     engines: {node: '>=6.9.0'}
 
-  '@baldeweg/ui@0.20.4':
-    resolution: {integrity: sha512-YnxTJTLdvI/zYWpslIqi6H+DHJaVogqaGdHF+IjUEt4jvy736DSEhIQwOPZB8D1rLaLnyfIs4NtsYFVYBUk5Cw==}
+  '@baldeweg/ui@0.21.1':
+    resolution: {integrity: sha512-A1kde8Wq5s2UmXbMpZjknqk9YQIVzUTaFN0B475N/7Td9X9b2F6qnHe6lYdjaMfj/s+ePYWTMqrlO5U8o3VVig==}
     peerDependencies:
-      '@tailwindcss/vite': 4.2.4
-      tailwindcss: 4.2.4
-      vue: 3.5.46
-      vue-router: 5.0.7
+      '@tailwindcss/vite': 4.3.5
+      tailwindcss: 4.3.5
+      vue: 3.5.48
+      vue-router: 5.7.6
 
   '@cacheable/memory@2.2.0':
     resolution: {integrity: sha512-CTLKqLItRCEixEAewD3/j9DB3/o96gpTPD4eJ1v+DGOlxZRZncRQkGYqqnAGCscYd6RNeXfGeiuCphsPtqyIfQ==}
@@ -4078,7 +4078,7 @@ snapshots:
       '@babel/helper-string-parser': 7.29.13
       '@babel/helper-validator-identifier': 7.29.7
 
-  '@baldeweg/ui@0.20.4(@tailwindcss/vite@4.3.5(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4)))(tailwindcss@4.3.5)(vue-router@5.7.7(@vue/compiler-sfc@3.5.48)(rolldown@1.6.0)(rollup@4.62.5)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4))(vue@3.5.48(typescript@6.0.3)))(vue@3.5.48(typescript@6.0.3))':
+  '@baldeweg/ui@0.21.1(@tailwindcss/vite@4.3.5(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4)))(tailwindcss@4.3.5)(vue-router@5.7.7(@vue/compiler-sfc@3.5.48)(rolldown@1.6.0)(rollup@4.62.5)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4))(vue@3.5.48(typescript@6.0.3)))(vue@3.5.48(typescript@6.0.3))':
     dependencies:
       '@tailwindcss/vite': 4.3.5(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4))
       tailwindcss: 4.3.5
