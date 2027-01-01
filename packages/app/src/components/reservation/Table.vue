@@ -46,31 +46,31 @@ const sum = computed(() => {
     </div>
   </BAlert>
 
-  <BTable v-else>
-    <table>
+  <div class="overflow-auto" v-else>
+    <table class="w-full">
       <thead>
         <tr>
-          <th>{{ $t('title') }}</th>
-          <th>{{ $t('author') }}</th>
-          <th>{{ $t('genre') }}</th>
-          <th class="alignRight">{{ $t('price') }}</th>
-          <th class="alignRight" width="24"></th>
+          <th class="border-b border-outline-low align-top p-2.5 text-left">{{ $t('title') }}</th>
+          <th class="border-b border-outline-low align-top p-2.5 text-left">{{ $t('author') }}</th>
+          <th class="border-b border-outline-low align-top p-2.5 text-left">{{ $t('genre') }}</th>
+          <th class="alignRight border-b border-outline-low align-top p-2.5 text-left">{{ $t('price') }}</th>
+          <th class="alignRight border-b border-outline-low align-top p-2.5 text-left" width="24"></th>
         </tr>
       </thead>
 
       <tbody>
         <tr v-for="product in products" :key="product.id">
-          <td>
+          <td class="border-b border-outline-low align-top p-2.5">
             <a :href="catalog + '/book/' + product.id" :class="{ 'text-red-900 line-through': isDeleted(product.id) }">
               {{ product.title }}
             </a>
             <span v-if="product.sold"> - {{ $t('sold') }}</span>
             <span v-if="product.removed"> - {{ $t('removed') }}</span>
           </td>
-          <td :class="{ 'text-red-900 line-through': isDeleted(product.id) }">{{ product.author.surname }}, {{ product.author.firstname }}</td>
-          <td :class="{ 'text-red-900 line-through': isDeleted(product.id) }">{{ product.genre.name }}</td>
-          <td class="alignRight" :class="{ 'text-red-900 line-through': isDeleted(product.id) }">{{ currency(product.price) }}</td>
-          <td class="alignRight">
+          <td class="border-b border-outline-low align-top p-2.5" :class="{ 'text-red-900 line-through': isDeleted(product.id) }">{{ product.author.surname }}, {{ product.author.firstname }}</td>
+          <td class="border-b border-outline-low align-top p-2.5" :class="{ 'text-red-900 line-through': isDeleted(product.id) }">{{ product.genre.name }}</td>
+          <td class="alignRight border-b border-outline-low align-top p-2.5" :class="{ 'text-red-900 line-through': isDeleted(product.id) }">{{ currency(product.price) }}</td>
+          <td class="alignRight border-b border-outline-low align-top p-2.5">
             <BTooltip v-if="isDeleted(product.id)" position="left" :text="t('restore_product')">
               <BMaterialIcon @click="emit('undo-remove-product', product.id)" hover color="var(--color-green-900)">undo
               </BMaterialIcon>
@@ -85,15 +85,15 @@ const sum = computed(() => {
 
       <tfoot class="sum">
         <tr>
-          <td colspan="3">
+          <td colspan="3" class="border-b border-outline-low align-top p-2.5">
             {{ $t('grand_total') }}
           </td>
-          <td class="alignRight">{{ currency(sum) }}</td>
-          <td></td>
+          <td class="alignRight border-b border-outline-low align-top p-2.5">{{ currency(sum) }}</td>
+          <td class="border-b border-outline-low align-top p-2.5"></td>
         </tr>
       </tfoot>
     </table>
-  </BTable>
+  </div>
 </template>
 
 <style scoped>
