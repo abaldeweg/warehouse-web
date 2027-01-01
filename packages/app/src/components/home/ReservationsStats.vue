@@ -12,7 +12,7 @@ const { t } = useI18n()
 
 <template>
     <h2 class="h2">{{ t('reservations') }}</h2>
-    <BTable>
+    <div class="app-table">
       <table :aria-label="t('reservations_statistics_desc')">
         <tbody>
           <tr>
@@ -29,7 +29,7 @@ const { t } = useI18n()
           </tr>
         </tbody>
       </table>
-    </BTable>
+    </div>
 
     <div class="mt-l">
       <RouterLink :to="{ name: 'reservation' }" >{{ t('view_all_reservations') }}</RouterLink>

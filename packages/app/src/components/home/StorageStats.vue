@@ -10,7 +10,7 @@ const { t } = useI18n()
 <template>
   <div v-if="stats" >
     <h2 class="h2">{{ t('storage') }}</h2>
-    <BTable>
+    <div class="app-table">
       <table :aria-label="t('storage_statistics_desc')">
         <tbody>
           <tr>
@@ -19,7 +19,7 @@ const { t } = useI18n()
           </tr>
         </tbody>
       </table>
-    </BTable>
+    </div>
   </div>
 </template>
 

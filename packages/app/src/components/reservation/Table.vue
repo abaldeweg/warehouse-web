@@ -46,7 +46,7 @@ const sum = computed(() => {
     </div>
   </BAlert>
 
-  <BTable v-else>
+  <div class="app-table" v-else>
     <table>
       <thead>
         <tr>
@@ -93,7 +93,7 @@ const sum = computed(() => {
         </tr>
       </tfoot>
     </table>
-  </BTable>
+  </div>
 </template>
 
 <style scoped>

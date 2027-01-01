@@ -17,7 +17,7 @@ onMounted((): void => {
 
 <template>
   <BContainer size="m">
-    <BTable>
+    <div class="app-table">
       <table :aria-label="t('branch')">
         <tbody>
           <tr>
@@ -56,11 +56,11 @@ onMounted((): void => {
           </tr>
         </tbody>
       </table>
-    </BTable>
+    </div>
   </BContainer>
 
   <BContainer size="m">
-    <BTable>
+    <div class="app-table">
       <table>
         <tbody>
           <tr>
@@ -69,10 +69,10 @@ onMounted((): void => {
           </tr>
         </tbody>
       </table>
-    </BTable>
+    </div>
 
     <div v-for="section in sections" :key="section.label">
-      <BTable v-if="section.entries.length">
+      <div class="app-table" v-if="section.entries.length">
         <table>
           <thead>
             <tr>
@@ -87,7 +87,7 @@ onMounted((): void => {
             </tr>
           </tbody>
         </table>
-      </BTable>
+      </div>
     </div>
   </BContainer>
 </template>

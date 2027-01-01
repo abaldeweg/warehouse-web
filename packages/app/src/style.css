@@ -1,3 +1,31 @@
 @import 'tailwindcss';
 @import '@baldeweg/ui/globals';
 @source "../node_modules/@baldeweg/ui/dist/ui.es.js";
+
+@layer components {
+  .app-table {
+    overflow: auto;
+  }
+
+  .app-table table {
+    width: 100%;
+    border-spacing: 0;
+    margin: 0;
+    padding: 0;
+  }
+
+  .app-table th {
+    text-align: left;
+  }
+
+  .app-table tr {
+    transition: background 0.3s;
+  }
+
+  .app-table th,
+  .app-table td {
+    border-bottom: 1px solid var(--color-neutral-200);
+    vertical-align: top;
+    padding: 10px;
+  }
+}

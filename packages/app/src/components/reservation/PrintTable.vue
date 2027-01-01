@@ -21,7 +21,7 @@ const sum = computed(() => {
 <template>
   <h2 class="h2">{{ $t('products') }}</h2>
 
-  <BTable>
+  <div class="app-table">
     <table>
       <thead>
         <tr>
@@ -53,7 +53,7 @@ const sum = computed(() => {
         </tr>
       </tfoot>
     </table>
-  </BTable>
+  </div>
 </template>
 
 <style scoped>

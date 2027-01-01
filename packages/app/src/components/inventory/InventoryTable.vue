@@ -28,7 +28,7 @@ const end = async (id: number): Promise<void> => {
 </script>
 
 <template>
-  <BTable v-if="inventories">
+  <div class="app-table" v-if="inventories">
     <table :aria-label="$t('inventory')">
       <thead>
         <tr>
@@ -59,7 +59,7 @@ const end = async (id: number): Promise<void> => {
         </tr>
       </tbody>
     </table>
-  </BTable>
+  </div>
 </template>
 
 <style scoped>
