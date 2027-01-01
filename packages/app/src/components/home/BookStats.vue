@@ -12,28 +12,28 @@ const { t } = useI18n()
 <template>
   <div  v-if="stats">
     <h2 class="h2">{{ t('products') }}</h2>
-    <div class="app-table">
-      <table :aria-label="t('book_statistics_desc')">
+    <div class="overflow-auto">
+      <table class="w-full" :aria-label="t('book_statistics_desc')">
         <tbody>
           <tr>
-            <td>{{ t('products') }}</td>
-            <td class="alignRight">{{ stats.all }}</td>
+            <td class="border-b border-outline-low align-top p-2.5">{{ t('products') }}</td>
+            <td class="alignRight border-b border-outline-low align-top p-2.5">{{ stats.all }}</td>
           </tr>
           <tr>
-            <td>{{ t('available_products') }}</td>
-            <td class="alignRight">{{ stats.available }}</td>
+            <td class="border-b border-outline-low align-top p-2.5">{{ t('available_products') }}</td>
+            <td class="alignRight border-b border-outline-low align-top p-2.5">{{ stats.available }}</td>
           </tr>
           <tr>
-            <td>{{ t('reserved_products') }}</td>
-            <td class="alignRight">{{ stats.reserved }}</td>
+            <td class="border-b border-outline-low align-top p-2.5">{{ t('reserved_products') }}</td>
+            <td class="alignRight border-b border-outline-low align-top p-2.5">{{ stats.reserved }}</td>
           </tr>
           <tr>
-            <td>{{ t('sold_products') }}</td>
-            <td class="alignRight">{{ stats.sold }}</td>
+            <td class="border-b border-outline-low align-top p-2.5">{{ t('sold_products') }}</td>
+            <td class="alignRight border-b border-outline-low align-top p-2.5">{{ stats.sold }}</td>
           </tr>
           <tr>
-            <td>{{ t('removed_products') }}</td>
-            <td class="alignRight">{{ stats.removed }}</td>
+            <td class="border-b border-outline-low align-top p-2.5">{{ t('removed_products') }}</td>
+            <td class="alignRight border-b border-outline-low align-top p-2.5">{{ stats.removed }}</td>
           </tr>
         </tbody>
       </table>

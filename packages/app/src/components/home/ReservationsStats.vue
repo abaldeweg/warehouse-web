@@ -12,20 +12,20 @@ const { t } = useI18n()
 
 <template>
     <h2 class="h2">{{ t('reservations') }}</h2>
-    <div class="app-table">
-      <table :aria-label="t('reservations_statistics_desc')">
+    <div class="overflow-auto">
+      <table class="w-full" :aria-label="t('reservations_statistics_desc')">
         <tbody>
           <tr>
-            <td>{{ t('total') }}</td>
-            <td class="alignRight">{{ countAllReservations }}</td>
+            <td class="border-b border-outline-low align-top p-2.5">{{ t('total') }}</td>
+            <td class="alignRight border-b border-outline-low align-top p-2.5">{{ countAllReservations }}</td>
           </tr>
           <tr>
-            <td>{{ t('new') }}</td>
-            <td class="alignRight">{{ countOpenReservations }}</td>
+            <td class="border-b border-outline-low align-top p-2.5">{{ t('new') }}</td>
+            <td class="alignRight border-b border-outline-low align-top p-2.5">{{ countOpenReservations }}</td>
           </tr>
           <tr>
-            <td>{{ t('outdated') }}</td>
-            <td class="alignRight">{{ countOutdatedReservations }}</td>
+            <td class="border-b border-outline-low align-top p-2.5">{{ t('outdated') }}</td>
+            <td class="alignRight border-b border-outline-low align-top p-2.5">{{ countOutdatedReservations }}</td>
           </tr>
         </tbody>
       </table>

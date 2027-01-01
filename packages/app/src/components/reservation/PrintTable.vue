@@ -21,35 +21,35 @@ const sum = computed(() => {
 <template>
   <h2 class="h2">{{ $t('products') }}</h2>
 
-  <div class="app-table">
-    <table>
+  <div class="overflow-auto">
+    <table class="w-full">
       <thead>
         <tr>
-          <th>{{ $t('title') }}</th>
-          <th>{{ $t('author') }}</th>
-          <th>{{ $t('genre') }}</th>
-          <th class="alignRight">{{ $t('price') }}</th>
+          <th class="border-b border-outline-low align-top p-2.5 text-left">{{ $t('title') }}</th>
+          <th class="border-b border-outline-low align-top p-2.5 text-left">{{ $t('author') }}</th>
+          <th class="border-b border-outline-low align-top p-2.5 text-left">{{ $t('genre') }}</th>
+          <th class="alignRight border-b border-outline-low align-top p-2.5 text-left">{{ $t('price') }}</th>
         </tr>
       </thead>
 
       <tbody>
         <tr v-for="(product, index) in products" :key="index">
-          <td>
+          <td class="border-b border-outline-low align-top p-2.5">
             {{ product.title }}
           </td>
-          <td>{{ product.author.surname }}, {{ product.author.firstname }}</td>
-          <td>{{ product.genre.name }}</td>
-          <td class="alignRight">{{ currency(product.price) }}</td>
+          <td class="border-b border-outline-low align-top p-2.5">{{ product.author.surname }}, {{ product.author.firstname }}</td>
+          <td class="border-b border-outline-low align-top p-2.5">{{ product.genre.name }}</td>
+          <td class="alignRight border-b border-outline-low align-top p-2.5">{{ currency(product.price) }}</td>
 
         </tr>
       </tbody>
 
       <tfoot class="sum">
         <tr>
-          <td colspan="3">
+          <td colspan="3" class="border-b border-outline-low align-top p-2.5">
             {{ $t('grand_total') }}
           </td>
-          <td class="alignRight">{{ currency(sum) }}</td>
+          <td class="alignRight border-b border-outline-low align-top p-2.5">{{ currency(sum) }}</td>
         </tr>
       </tfoot>
     </table>

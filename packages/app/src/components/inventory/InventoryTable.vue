@@ -28,14 +28,14 @@ const end = async (id: number): Promise<void> => {
 </script>
 
 <template>
-  <div class="app-table" v-if="inventories">
-    <table :aria-label="$t('inventory')">
+  <div class="overflow-auto" v-if="inventories">
+    <table class="w-full" :aria-label="$t('inventory')">
       <thead>
         <tr>
-          <th scope="col">{{ $t('started_at') }}</th>
-          <th scope="col">{{ $t('ended_at') }}</th>
-          <th scope="col" class="alignRight">{{ $t('found') }}</th>
-          <th scope="col" class="alignRight">
+          <th scope="col" class="border-b border-outline-low align-top p-2.5 text-left">{{ $t('started_at') }}</th>
+          <th scope="col" class="border-b border-outline-low align-top p-2.5 text-left">{{ $t('ended_at') }}</th>
+          <th scope="col" class="alignRight border-b border-outline-low align-top p-2.5 text-left">{{ $t('found') }}</th>
+          <th scope="col" class="alignRight border-b border-outline-low align-top p-2.5 text-left">
             {{ $t('not_found') }}
           </th>
         </tr>
@@ -43,8 +43,8 @@ const end = async (id: number): Promise<void> => {
 
       <tbody>
         <tr v-for="inventory in inventories" :key="inventory.id">
-          <td>{{ inventory.startedAt ? formatDate(inventory.startedAt) : null }}</td>
-          <td>
+          <td class="border-b border-outline-low align-top p-2.5">{{ inventory.startedAt ? formatDate(inventory.startedAt) : null }}</td>
+          <td class="border-b border-outline-low align-top p-2.5">
             {{ inventory.endedAt ? formatDate(inventory.endedAt) : null }}
             <BButton
               design="text"
@@ -54,8 +54,8 @@ const end = async (id: number): Promise<void> => {
               {{ $t('end') }}
             </BButton>
           </td>
-          <td class="alignRight">{{ inventory.found }}</td>
-          <td class="alignRight">{{ inventory.notFound }}</td>
+          <td class="alignRight border-b border-outline-low align-top p-2.5">{{ inventory.found }}</td>
+          <td class="alignRight border-b border-outline-low align-top p-2.5">{{ inventory.notFound }}</td>
         </tr>
       </tbody>
     </table>
