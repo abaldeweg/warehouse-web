@@ -9,7 +9,7 @@
 .toolbar {
   display: flex;
   justify-content: space-between;
-  border: 1px solid var(--color-neutral-200);
+  border: 1px solid var(--color-outline-low);
   border-radius: 20px;
   padding: 20px;
 }

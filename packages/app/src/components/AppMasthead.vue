@@ -80,7 +80,7 @@ body {
 }
 
 .masthead {
-  border-bottom: 1px solid var(--color-neutral-200);
+  border-bottom: 1px solid var(--color-outline-low);
   height: var(--masthead-top-height);
   display: flex;
   align-items: center;

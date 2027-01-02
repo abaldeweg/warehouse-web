@@ -72,11 +72,11 @@ const sum = computed(() => {
           <td class="alignRight border-b border-outline-low align-top p-2.5" :class="{ 'text-red-900 line-through': isDeleted(product.id) }">{{ currency(product.price) }}</td>
           <td class="alignRight border-b border-outline-low align-top p-2.5">
             <BTooltip v-if="isDeleted(product.id)" position="left" :text="t('restore_product')">
-              <BMaterialIcon @click="emit('undo-remove-product', product.id)" hover color="var(--color-green-900)">undo
+              <BMaterialIcon @click="emit('undo-remove-product', product.id)" hover color="var(--color-success)">undo
               </BMaterialIcon>
             </BTooltip>
             <BTooltip v-else position="left" :text="t('remove_from_reservation')">
-              <BMaterialIcon @click="emit('remove-product', product.id)" hover color="var(--color-red-900)">cancel
+              <BMaterialIcon @click="emit('remove-product', product.id)" hover color="var(--color-error)">cancel
               </BMaterialIcon>
             </BTooltip>
           </td>

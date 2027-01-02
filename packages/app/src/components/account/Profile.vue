@@ -34,14 +34,14 @@ const { logout } = useLogout()
 <style scoped>
 .media {
   border-radius: 5px;
-  background: var(--color-neutral-200);
+  background: var(--color-surface-container);
   background: linear-gradient(90deg, var(--color-primary) 0%, var(--color-primary-container) 100%);
   height: 10px;
   margin-bottom: 20px;
 }
 
 .branch {
-  color: var(--color-neutral-600);
+  color: var(--color-on-surface-low);
 }
 
 .actions {
