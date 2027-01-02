@@ -108,8 +108,8 @@ onBeforeUnmount((): void => {
   right: 20px;
   width: 48px;
   height: 48px;
-  background-color: var(--color-neutral-950);
-  color: var(--color-neutral-100);
+  background-color: var(--color-on-surface);
+  color: var(--color-surface);
   border: none;
   border-radius: 50%;
   cursor: pointer;
@@ -119,6 +119,6 @@ onBeforeUnmount((): void => {
 }
 
 .scroll-to-top:hover {
-  background-color: var(--color-neutral-800);
+  background-color: var(--color-on-surface-high);
 }
 </style>

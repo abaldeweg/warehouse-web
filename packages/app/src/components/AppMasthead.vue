@@ -26,7 +26,7 @@ onUnmounted(() => {
 </script>
 
 <template>
-  <header class="masthead bg-neutral-100">
+  <header class="masthead bg-surface">
     <div class="masthead_start" v-if="isAuthenticated">
       <span @click="emit('open-drawer')">
         <BMaterialIcon hover>menu</BMaterialIcon>
@@ -80,7 +80,7 @@ body {
 }
 
 .masthead {
-  border-bottom: 1px solid var(--color-neutral-200);
+  border-bottom: 1px solid var(--color-outline-low);
   height: var(--masthead-top-height);
   display: flex;
   align-items: center;
