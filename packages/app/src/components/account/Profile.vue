@@ -35,7 +35,7 @@ const { logout } = useLogout()
 .media {
   border-radius: 5px;
   background: var(--color-neutral-200);
-  background: linear-gradient(90deg, var(--color-primary-900) 0%, var(--color-primary-100) 100%);
+  background: linear-gradient(90deg, var(--color-primary) 0%, var(--color-primary-container) 100%);
   height: 10px;
   margin-bottom: 20px;
 }
