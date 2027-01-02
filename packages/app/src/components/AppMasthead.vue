@@ -26,7 +26,7 @@ onUnmounted(() => {
 </script>
 
 <template>
-  <header class="masthead bg-surface">
+  <header class="masthead bg-surface/90 backdrop-blur-s">
     <div class="masthead_start" v-if="isAuthenticated">
       <span @click="emit('open-drawer')">
         <BMaterialIcon hover>menu</BMaterialIcon>
