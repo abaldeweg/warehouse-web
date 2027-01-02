@@ -61,15 +61,15 @@ const sum = computed(() => {
       <tbody>
         <tr v-for="product in products" :key="product.id">
           <td class="border-b border-outline-low align-top p-2.5">
-            <a :href="catalog + '/book/' + product.id" :class="{ 'text-red-900 line-through': isDeleted(product.id) }">
+            <a :href="catalog + '/book/' + product.id" :class="{ 'text-error line-through': isDeleted(product.id) }">
               {{ product.title }}
             </a>
             <span v-if="product.sold"> - {{ $t('sold') }}</span>
             <span v-if="product.removed"> - {{ $t('removed') }}</span>
           </td>
-          <td class="border-b border-outline-low align-top p-2.5" :class="{ 'text-red-900 line-through': isDeleted(product.id) }">{{ product.author.surname }}, {{ product.author.firstname }}</td>
-          <td class="border-b border-outline-low align-top p-2.5" :class="{ 'text-red-900 line-through': isDeleted(product.id) }">{{ product.genre.name }}</td>
-          <td class="alignRight border-b border-outline-low align-top p-2.5" :class="{ 'text-red-900 line-through': isDeleted(product.id) }">{{ currency(product.price) }}</td>
+          <td class="border-b border-outline-low align-top p-2.5" :class="{ 'text-error line-through': isDeleted(product.id) }">{{ product.author.surname }}, {{ product.author.firstname }}</td>
+          <td class="border-b border-outline-low align-top p-2.5" :class="{ 'text-error line-through': isDeleted(product.id) }">{{ product.genre.name }}</td>
+          <td class="alignRight border-b border-outline-low align-top p-2.5" :class="{ 'text-error line-through': isDeleted(product.id) }">{{ currency(product.price) }}</td>
           <td class="alignRight border-b border-outline-low align-top p-2.5">
             <BTooltip v-if="isDeleted(product.id)" position="left" :text="t('restore_product')">
               <BMaterialIcon @click="emit('undo-remove-product', product.id)" hover color="var(--color-success)">undo
